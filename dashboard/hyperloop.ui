@@ -1,0 +1,1242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>2388</width>
+    <height>885</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QWidget" name="centralWidget" native="true">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>-50</y>
+      <width>2271</width>
+      <height>971</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <widget class="QFrame" name="top_status_bar">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>40</y>
+       <width>1061</width>
+       <height>111</height>
+      </rect>
+     </property>
+     <property name="autoFillBackground">
+      <bool>false</bool>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: #121212;
+</string>
+     </property>
+     <property name="frameShape">
+      <enum>QFrame::Box</enum>
+     </property>
+     <property name="frameShadow">
+      <enum>QFrame::Raised</enum>
+     </property>
+     <widget class="QLabel" name="labelPodMode">
+      <property name="geometry">
+       <rect>
+        <x>90</x>
+        <y>30</y>
+        <width>181</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>120</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>-1</pointsize>
+        <weight>75</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: white;
+background-color: #2c2c2c;
+padding: 4px 8px;
+border-radius: 4px;
+font-size: 20px;
+font-weight: bold;
+
+</string>
+      </property>
+      <property name="text">
+       <string>ACCLERATION</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="labelPowerStatus">
+      <property name="geometry">
+       <rect>
+        <x>610</x>
+        <y>40</y>
+        <width>111</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>110</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">    font-size: 11px;
+    color: #bbbbbb;
+    background-color: #2a2a2a;
+    border-radius: 10px;
+    padding: 4px 10px;</string>
+      </property>
+      <property name="text">
+       <string>POWER : OK</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="labelBrakeStatus">
+      <property name="geometry">
+       <rect>
+        <x>440</x>
+        <y>40</y>
+        <width>141</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>110</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">    font-size: 11px;
+    color: #bbbbbb;
+    background-color: #2a2a2a;
+    border-radius: 10px;
+    padding: 4px 10px;
+</string>
+      </property>
+      <property name="text">
+       <string>BRAKE : RELEASED</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="labelTime">
+      <property name="geometry">
+       <rect>
+        <x>750</x>
+        <y>40</y>
+        <width>101</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: white;
+background-color: #2c2c2c;
+padding: 4px 8px;
+border-radius: 4px;
+</string>
+      </property>
+      <property name="text">
+       <string>00 : 00 : 00</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="labelHealth">
+      <property name="geometry">
+       <rect>
+        <x>930</x>
+        <y>40</y>
+        <width>110</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>110</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color: white;
+background-color: green;
+padding: 6px;
+border-radius: 6px;
+</string>
+      </property>
+      <property name="text">
+       <string>HEALTHY</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="labelCommsStatus">
+      <property name="geometry">
+       <rect>
+        <x>300</x>
+        <y>40</y>
+        <width>111</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>110</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+font-size: 11px;
+    color: #bbbbbb;
+    background-color: #2a2a2a;
+    border-radius: 10px;
+    padding: 4px 10px;</string>
+      </property>
+      <property name="text">
+       <string>COMMS : OK</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="labelPodModeColor">
+      <property name="geometry">
+       <rect>
+        <x>30</x>
+        <y>40</y>
+        <width>31</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>20</width>
+        <height>20</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: #2a5bd7;   /* blue */
+
+border-radius: 10px;
+</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="middleContent" native="true">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>170</y>
+       <width>1061</width>
+       <height>441</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: #121212;
+</string>
+     </property>
+     <widget class="QFrame" name="leftPositionPanel">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>20</y>
+        <width>291</width>
+        <height>411</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: #121212;
+</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <widget class="QLabel" name="labelDistance">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>260</y>
+         <width>191</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>12</pointsize>
+         <weight>50</weight>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: white;
+background-color: #2c2c2c;
+padding: 4px 8px;
+border-radius: 4px;
+</string>
+       </property>
+       <property name="text">
+        <string>Distance : 0.0 km</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="labelPosition">
+       <property name="geometry">
+        <rect>
+         <x>12</x>
+         <y>12</y>
+         <width>191</width>
+         <height>24</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>12</pointsize>
+         <weight>75</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: white;
+background-color: #2c2c2c;
+padding: 4px 8px;
+border-radius: 4px;
+</string>
+       </property>
+       <property name="text">
+        <string>POD POSITION</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="labelStation">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>300</y>
+         <width>201</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>10</pointsize>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: white;
+background-color: #2c2c2c;
+padding: 4px 8px;
+border-radius: 4px;
+</string>
+       </property>
+       <property name="text">
+        <string>Nearest Station : Trichy</string>
+       </property>
+      </widget>
+      <widget class="QGraphicsView" name="graphicsTrackView">
+       <property name="geometry">
+        <rect>
+         <x>12</x>
+         <y>43</y>
+         <width>256</width>
+         <height>192</height>
+        </rect>
+       </property>
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>180</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #111111;
+border: 1px solid #333333;
+border-radius: 6px;
+</string>
+       </property>
+       <property name="frameShape">
+        <enum>QFrame::Box</enum>
+       </property>
+       <property name="frameShadow">
+        <enum>QFrame::Sunken</enum>
+       </property>
+      </widget>
+      <widget class="QLabel" name="labellat">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>340</y>
+         <width>101</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: white;
+background-color: #2c2c2c;
+padding: 4px 8px;
+border-radius: 4px;
+</string>
+       </property>
+       <property name="text">
+        <string>Lat: 12.9716°</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="labellon">
+       <property name="geometry">
+        <rect>
+         <x>130</x>
+         <y>340</y>
+         <width>101</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: white;
+background-color: #2c2c2c;
+padding: 4px 8px;
+border-radius: 4px;
+</string>
+       </property>
+       <property name="text">
+        <string>Lon: 77.5946°</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="labelDirection">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>380</y>
+         <width>131</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>24</pointsize>
+         <weight>75</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: white;
+background-color: #2c2c2c;
+padding: 4px 8px;
+border-radius: 4px;
+</string>
+       </property>
+       <property name="text">
+        <string>➝</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QFrame" name="centerMotionPanel">
+      <property name="geometry">
+       <rect>
+        <x>330</x>
+        <y>20</y>
+        <width>451</width>
+        <height>331</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>420</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::NoFrame</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <layout class="QGridLayout" name="gridLayout">
+       <item row="0" column="0">
+        <widget class="QWidget" name="widget" native="true">
+         <widget class="QLabel" name="labelSpeedUnit">
+          <property name="geometry">
+           <rect>
+            <x>10</x>
+            <y>120</y>
+            <width>191</width>
+            <height>21</height>
+           </rect>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">color: white;
+background-color: #2c2c2c;
+padding: 4px 8px;
+border-radius: 4px;
+</string>
+          </property>
+          <property name="text">
+           <string>m/s</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignCenter</set>
+          </property>
+         </widget>
+         <widget class="QWidget" name="plotSpeed" native="true">
+          <property name="geometry">
+           <rect>
+            <x>11</x>
+            <y>11</y>
+            <width>189</width>
+            <height>101</height>
+           </rect>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">    background-color: #151515;
+    border-radius: 14px;
+    border: 1px solid #2a2a2a;
+</string>
+          </property>
+         </widget>
+        </widget>
+       </item>
+       <item row="0" column="1">
+        <widget class="QWidget" name="widget_2" native="true">
+         <widget class="QLabel" name="labelAccelUnit">
+          <property name="geometry">
+           <rect>
+            <x>10</x>
+            <y>120</y>
+            <width>191</width>
+            <height>24</height>
+           </rect>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">color: white;
+background-color: #2c2c2c;
+padding: 4px 8px;
+border-radius: 4px;
+</string>
+          </property>
+          <property name="text">
+           <string>m/s²</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignCenter</set>
+          </property>
+         </widget>
+         <widget class="QWidget" name="plotAcceleration" native="true">
+          <property name="geometry">
+           <rect>
+            <x>11</x>
+            <y>11</y>
+            <width>189</width>
+            <height>101</height>
+           </rect>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">    background-color: #151515;
+    border-radius: 14px;
+    border: 1px solid #2a2a2a;
+</string>
+          </property>
+         </widget>
+        </widget>
+       </item>
+       <item row="1" column="0">
+        <widget class="QWidget" name="widget_3" native="true">
+         <widget class="QProgressBar" name="barBrakeForce">
+          <property name="geometry">
+           <rect>
+            <x>40</x>
+            <y>60</y>
+            <width>141</width>
+            <height>41</height>
+           </rect>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">QProgressBar {
+    background-color: #e0e0e0;
+    border-radius: 6px;
+}
+
+</string>
+          </property>
+          <property name="value">
+           <number>24</number>
+          </property>
+         </widget>
+        </widget>
+       </item>
+       <item row="1" column="1">
+        <widget class="QWidget" name="widget_4" native="true">
+         <widget class="QLabel" name="labelRPM">
+          <property name="geometry">
+           <rect>
+            <x>10</x>
+            <y>120</y>
+            <width>191</width>
+            <height>21</height>
+           </rect>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">color: white;
+background-color: #2c2c2c;
+padding: 4px 8px;
+border-radius: 4px;
+</string>
+          </property>
+          <property name="text">
+           <string>RPM</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignCenter</set>
+          </property>
+         </widget>
+         <widget class="QWidget" name="plotRPM" native="true">
+          <property name="geometry">
+           <rect>
+            <x>11</x>
+            <y>11</y>
+            <width>189</width>
+            <height>101</height>
+           </rect>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">    background-color: #151515;
+    border-radius: 14px;
+    border: 1px solid #2a2a2a;
+</string>
+          </property>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QFrame" name="rightAlertPanel">
+      <property name="geometry">
+       <rect>
+        <x>780</x>
+        <y>20</y>
+        <width>282</width>
+        <height>411</height>
+       </rect>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::Box</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <widget class="QPushButton" name="btnEmergencyStop">
+       <property name="geometry">
+        <rect>
+         <x>20</x>
+         <y>340</y>
+         <width>241</width>
+         <height>51</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>14</pointsize>
+         <weight>75</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QPushButton {
+  background-color: #b00000;
+  color: white;
+  border-radius: 10px;
+}
+QPushButton:hover {
+  background-color: #d00000;
+}
+QPushButton:pressed {
+  background-color: #800000;
+}
+</string>
+       </property>
+       <property name="text">
+        <string>EMERGENCY STOP</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="labelAlertTitle">
+       <property name="geometry">
+        <rect>
+         <x>13</x>
+         <y>13</y>
+         <width>77</width>
+         <height>24</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>12</pointsize>
+         <weight>75</weight>
+         <bold>true</bold>
+        </font>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: #ff5555;
+letter-spacing: 1px;
+</string>
+       </property>
+       <property name="text">
+        <string>ALERTS</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="labelOverSpeed">
+       <property name="geometry">
+        <rect>
+         <x>20</x>
+         <y>220</y>
+         <width>91</width>
+         <height>32</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">
+font-weight: bold;
+border-radius: 6px;
+    background-color: #1a1a1a;
+    color: #666;</string>
+       </property>
+       <property name="text">
+        <string>OVER SPEED</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+      <widget class="QLabel" name="labelPressureLoss">
+       <property name="geometry">
+        <rect>
+         <x>20</x>
+         <y>300</y>
+         <width>151</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">    background-color: #1a1a1a;
+    color: #666;
+font-weight: bold;
+border-radius: 6px;
+</string>
+       </property>
+       <property name="text">
+        <string>PRESSURE LOSS</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+      <widget class="QLabel" name="labelOverTemp">
+       <property name="geometry">
+        <rect>
+         <x>20</x>
+         <y>260</y>
+         <width>151</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">    background-color: #1a1a1a;
+    color: #666;
+font-weight: bold;
+border-radius: 6px;
+</string>
+       </property>
+       <property name="text">
+        <string>OVER TEMPERATURE</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+      <widget class="QListWidget" name="listAlerts">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>40</y>
+         <width>256</width>
+         <height>171</height>
+        </rect>
+       </property>
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>120</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QListWidget {
+    background-color: #101010;
+    border-radius: 12px;
+  color: #dddddd;
+  border: 1px solid #333;
+}
+QListWidget::item:selected {
+  background-color: #444;
+}
+</string>
+       </property>
+      </widget>
+     </widget>
+    </widget>
+    <widget class="QTabWidget" name="bottomSensorTabs">
+     <property name="geometry">
+      <rect>
+       <x>20</x>
+       <y>630</y>
+       <width>1061</width>
+       <height>271</height>
+      </rect>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">background-color: #121212;
+</string>
+     </property>
+     <property name="currentIndex">
+      <number>0</number>
+     </property>
+     <widget class="QWidget" name="tab">
+      <attribute name="title">
+       <string>ENVIRONMENT</string>
+      </attribute>
+      <widget class="QWidget" name="plotPressure" native="true">
+       <property name="geometry">
+        <rect>
+         <x>11</x>
+         <y>11</y>
+         <width>341</width>
+         <height>171</height>
+        </rect>
+       </property>
+       <property name="sizePolicy">
+        <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+         <horstretch>0</horstretch>
+         <verstretch>0</verstretch>
+        </sizepolicy>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #111;
+border: 1px solid #333;
+border-radius: 6px;
+</string>
+       </property>
+      </widget>
+      <widget class="QWidget" name="plotTemperature" native="true">
+       <property name="geometry">
+        <rect>
+         <x>370</x>
+         <y>10</y>
+         <width>371</width>
+         <height>171</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #111;
+border: 1px solid #333;
+border-radius: 6px;
+</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="labelHumidity">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>200</y>
+         <width>171</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: white;
+background-color: #2c2c2c;
+padding: 4px 8px;
+border-radius: 4px;
+</string>
+       </property>
+       <property name="text">
+        <string>Humidity: -- %
+</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QWidget" name="tab_2">
+      <attribute name="title">
+       <string>STRUCTURAL</string>
+      </attribute>
+      <layout class="QGridLayout" name="gridLayout_3">
+       <item row="1" column="0">
+        <widget class="QWidget" name="plotVibration" native="true">
+         <property name="styleSheet">
+          <string notr="true">background-color: #111;
+border: 1px solid #333;
+border-radius: 6px;
+</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="1" rowspan="2" colspan="2">
+        <widget class="QListWidget" name="listShockEvents">
+         <property name="styleSheet">
+          <string notr="true">QListWidget {
+    background-color: #101010;
+    border-radius: 12px;
+  color: #dddddd;
+  border: 1px solid #333;
+}
+QListWidget::item:selected {
+  background-color: #444;
+}
+</string>
+         </property>
+        </widget>
+       </item>
+       <item row="0" column="0">
+        <widget class="QWidget" name="plotTilt" native="true">
+         <property name="styleSheet">
+          <string notr="true">background-color: #111;
+border: 1px solid #333;
+border-radius: 6px;
+</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="tab_3">
+      <attribute name="title">
+       <string>ELECTRICAL</string>
+      </attribute>
+      <widget class="QProgressBar" name="barBattery">
+       <property name="geometry">
+        <rect>
+         <x>11</x>
+         <y>11</y>
+         <width>251</width>
+         <height>24</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QProgressBar {
+    background-color: #e0e0e0;
+    border-radius: 6px;
+}
+</string>
+       </property>
+       <property name="value">
+        <number>24</number>
+       </property>
+      </widget>
+      <widget class="QLabel" name="labelPowerUsage">
+       <property name="geometry">
+        <rect>
+         <x>360</x>
+         <y>10</y>
+         <width>161</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">color: white;
+background-color: #2c2c2c;
+padding: 4px 8px;
+border-radius: 4px;
+</string>
+       </property>
+       <property name="text">
+        <string>Power: -- W</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+      <widget class="QWidget" name="plotVoltage" native="true">
+       <property name="geometry">
+        <rect>
+         <x>10</x>
+         <y>60</y>
+         <width>271</width>
+         <height>162</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #111;
+border: 1px solid #333;
+border-radius: 6px;
+</string>
+       </property>
+      </widget>
+      <widget class="QWidget" name="plotCurrent" native="true">
+       <property name="geometry">
+        <rect>
+         <x>330</x>
+         <y>60</y>
+         <width>261</width>
+         <height>162</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: #111;
+border: 1px solid #333;
+border-radius: 6px;
+</string>
+       </property>
+      </widget>
+     </widget>
+    </widget>
+    <widget class="QProgressBar" name="barGapRight">
+     <property name="geometry">
+      <rect>
+       <x>1260</x>
+       <y>170</y>
+       <width>61</width>
+       <height>151</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::WheelFocus</enum>
+     </property>
+     <property name="value">
+      <number>24</number>
+     </property>
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+     <property name="invertedAppearance">
+      <bool>false</bool>
+     </property>
+     <property name="format">
+      <string>%p</string>
+     </property>
+    </widget>
+    <widget class="QProgressBar" name="barGapBottom">
+     <property name="geometry">
+      <rect>
+       <x>1590</x>
+       <y>80</y>
+       <width>61</width>
+       <height>151</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::WheelFocus</enum>
+     </property>
+     <property name="value">
+      <number>24</number>
+     </property>
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+     <property name="invertedAppearance">
+      <bool>false</bool>
+     </property>
+     <property name="format">
+      <string>%p</string>
+     </property>
+    </widget>
+    <widget class="QProgressBar" name="barGapLeft">
+     <property name="geometry">
+      <rect>
+       <x>1740</x>
+       <y>550</y>
+       <width>61</width>
+       <height>151</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::WheelFocus</enum>
+     </property>
+     <property name="value">
+      <number>24</number>
+     </property>
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+     <property name="invertedAppearance">
+      <bool>false</bool>
+     </property>
+     <property name="format">
+      <string>%p</string>
+     </property>
+    </widget>
+    <widget class="QProgressBar" name="barGapTop">
+     <property name="geometry">
+      <rect>
+       <x>1170</x>
+       <y>500</y>
+       <width>61</width>
+       <height>151</height>
+      </rect>
+     </property>
+     <property name="focusPolicy">
+      <enum>Qt::WheelFocus</enum>
+     </property>
+     <property name="value">
+      <number>24</number>
+     </property>
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+     <property name="invertedAppearance">
+      <bool>false</bool>
+     </property>
+     <property name="format">
+      <string>%p</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_2">
+     <property name="geometry">
+      <rect>
+       <x>1170</x>
+       <y>480</y>
+       <width>55</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Gap Top</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_3">
+     <property name="geometry">
+      <rect>
+       <x>1740</x>
+       <y>530</y>
+       <width>55</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Gap Left</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_4">
+     <property name="geometry">
+      <rect>
+       <x>1590</x>
+       <y>60</y>
+       <width>71</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Gap Bottom</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_5">
+     <property name="geometry">
+      <rect>
+       <x>1260</x>
+       <y>150</y>
+       <width>55</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Gap Right</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label">
+     <property name="geometry">
+      <rect>
+       <x>1070</x>
+       <y>70</y>
+       <width>900</width>
+       <height>771</height>
+      </rect>
+     </property>
+     <property name="minimumSize">
+      <size>
+       <width>900</width>
+       <height>0</height>
+      </size>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="pixmap">
+      <pixmap>../../../../../Pictures/Screenshots/Screenshot 2025-12-22 004521.png</pixmap>
+     </property>
+     <property name="scaledContents">
+      <bool>false</bool>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+     <property name="wordWrap">
+      <bool>false</bool>
+     </property>
+     <property name="openExternalLinks">
+      <bool>false</bool>
+     </property>
+    </widget>
+    <zorder>label</zorder>
+    <zorder>top_status_bar</zorder>
+    <zorder>middleContent</zorder>
+    <zorder>bottomSensorTabs</zorder>
+    <zorder>barGapRight</zorder>
+    <zorder>barGapBottom</zorder>
+    <zorder>barGapLeft</zorder>
+    <zorder>barGapTop</zorder>
+    <zorder>label_2</zorder>
+    <zorder>label_3</zorder>
+    <zorder>label_4</zorder>
+    <zorder>label_5</zorder>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>2388</width>
+     <height>26</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
